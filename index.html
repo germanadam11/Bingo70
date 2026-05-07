@@ -299,6 +299,25 @@ body {
 }
 .btn-end:active { background: rgba(248,113,113,0.1); }
 
+/* ── FONTOS NOTE ────────────────────────────────────────────────── */
+.fontos-note {
+  max-width: 360px; width: 100%;
+  position: relative; z-index: 1;
+  margin-bottom: 24px; text-align: left;
+}
+.fontos-label {
+  font-weight: 800; color: #fbbf24;
+  display: block; margin-bottom: 8px;
+  letter-spacing: 0.04em; text-align: center;
+}
+.fontos-note ol {
+  padding-left: 18px;
+  color: #fde68a;
+  font-size: 13.5px; line-height: 1.65;
+  margin: 0;
+}
+.fontos-note li { margin-bottom: 3px; }
+
 /* ── LEADERBOARD ────────────────────────────────────────────────── */
 .lb-wrap {
   width: 100%; max-width: 360px;
@@ -344,6 +363,14 @@ body {
   </div>
 
   <p class="subtitle">Egész estés játék a szülinapi buli alatt</p>
+
+  <div class="fontos-note">
+    <span class="fontos-label">⚠️ FONTOS ⚠️</span>
+    <ol>
+      <li>Csak azt az Eseményt jelöld meg, amit <strong>TE magad</strong> láttál / hallottál / csináltál</li>
+      <li>Ez egy <strong>bizalmon alapuló</strong> játék — mindenki maga írja a pontjait</li>
+    </ol>
+  </div>
 
   <div class="mini-card-wrap" aria-hidden="true">
     <div class="mini-card" id="miniCard"></div>
@@ -433,8 +460,8 @@ body {
   <div class="rule-card">
     <div class="rule-icon">📶</div>
     <div class="rule-text">
-      <h3>Nem kell internet!</h3>
-      <p>A játék teljes egészében a telefonodon fut. Az első betöltés után nincs szükség internetkapcsolatra – játszhatsz akár a legsötétebb bulihelyen is!</p>
+      <h3>Online és offline funkciók</h3>
+      <p>A játék maga teljesen offline fut a telefonodon – kártyát húzhatsz és mezőket jelölhetsz internet nélkül is. <strong>Az Állások frissítéséhez azonban internetkapcsolat szükséges</strong> – a pontjaid csak akkor kerülnek fel a táblázatra, ha a mentéskor van kapcsolat.</p>
     </div>
   </div>
 
@@ -500,38 +527,32 @@ body {
 //  EVENTS POOL
 // ═══════════════════════════════════════════════════════════════════
 const EVENTS = [
+  // ── your events ──────────────────────────────────────────────
   'Györgyi\nörömkönnyek\nközt',
-  'Péter\nénekel',
+  'Péter\nkarokezik',
   'Judit\ngitározik',
-  'Eltörik\negy pohár',
-  'Kidurran\negy lufi',
+  'Györgyi\nleveszi\na cipőjét',
   'Elhangzik:\n„Mint a mókus"',
   'Koccintottam\nvalakivel',
   'Kakiltam\na buliban 💩',
+  'Szelfiztem\naz\nünnepelttel',
+  'Hangos,\nvisítós nevetés\ntör ki',
+  'Kidurran\negy lufi',
+  'Györgyi\nmeglepődik\nvalamin',
+  // ── extra events ─────────────────────────────────────────────
+  'Eltörik\negy pohár',
   'Valaki\ntáncra perdül',
   'Elhangzik\negy köszöntő\nbeszéd',
-  'Fényképeznek\ncsoportos selfiet',
-  'Megjelenik\negy meglepetés\nvendég',
-  'Valaki\nsírva nevet',
-  'Tortagyertya\nelfújás!',
-  'Felcsendül a\n„Boldog\nszülinapot"',
+  'Tortagyertya\nelfújás! 🕯️',
+  'Felcsendül\na „Boldog\nszülinapot"',
   'Valaki\nelszámolja\na gyertyákat',
-  'Szóba kerül\na múlt',
-  'Valaki\nmegcsúszik\na táncparketten',
-  'Elhangzik:\n„Már nem is\nvoltunk fiatalok"',
-  'Valaki\nmobilja lemerül',
-  'Vegán étel\nkerül az asztalra',
-  'Valaki\nkétszer vesz\na tortából',
-  'Felnő a\nluficsokor',
-  'Közös fotó\naz\nünnepelttel',
-  'Valaki\nelfelejti\na köszöntőt',
-  'Elhangzik:\n„De régen volt!"',
+  'Szóba kerül\na régi szép\nidők',
+  'Elhangzik:\n„De régen\nvolt!"',
   'Gyerekkori\ntörténet kerül\nszóba',
-  'Valaki\nugrál örömében',
-  'Bekötik\na szemét\nmeglepetésnek',
-  'Valaki sütit\nhoz\notthonról',
   'Champagne\npop! 🍾',
-  'Tele van\na szemetes',
+  'Megjelenik\negy meglepetés\nvendég',
+  'Csoportos\nselfie készül 📸',
+  'Valaki\nsírva nevet',
 ];
 
 const JOKER_LABEL = '⭐\nJOKER\n⭐';
